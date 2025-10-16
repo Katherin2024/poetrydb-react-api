@@ -17,7 +17,7 @@ export default function About() {
       </ul>
 
       <p>
-        Proyecto educativo desarrollado por <strong>Luna</strong> con fines de aprendizaje.
+        Proyecto educativo desarrollado por <strong>Katherin Aviles</strong> con fines de aprendizaje.
       </p>
     </div>
   );
